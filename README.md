@@ -23,7 +23,7 @@ An AI-powered platform for running innovation challenges and hackathons.
 
 `Next.js 16` `React 19` `TypeScript` `Supabase / Postgres` `Gemini AI` `Tailwind` `Vercel`
 
-### 🧠 [NEXORA AI](https://github.com/imtiazahd20/nexora-ai)
+### 🧠 [NEXORA AI](https://github.com/imtiazahd20/nexora-ai) · [**Live demo →**](https://nexora-ai-one-rho.vercel.app)
 An enterprise AI workspace: a company assistant that answers from internal documents.
 
 - **Grounded AI assistant** – streaming answers with citations, drawn only from documents the user is allowed to see (RAG + hybrid search)
