@@ -1,10 +1,22 @@
 # Hi, I'm Imtiaz 👋
 
-**AI-first B2B tech sales & go-to-market builder.**
+**AI-first outbound and enterprise sales professional · 8+ years in global B2B SaaS and IT sales.**
 
-I use AI across my whole job: researching markets and accounts, running outbound, automating sales
-workflows, and turning product ideas into working, deployed prototypes. I sell technology to
-enterprises by day, and I build AI products by pair-programming with Claude.
+I build the systems that create pipeline, and I close the deals that come out of them. Outbound has been
+the thread through my whole career: lead generation and market research for Tier 1 accounts at Quantanite,
+building the outbound pre-sales process and a 20+ person lead research team at Eskimi, and rebuilding
+outbound from zero at Inument, where I lead the business development team. Today I also close global
+enterprise deals at IdeaScale.
+
+AI runs through all of it. I use it to research accounts and markets, shape ICPs and persona messaging,
+personalise outreach at scale, analyse sales calls, keep the CRM clean and automate sales workflows.
+I also build AI products myself by pair-programming with Claude.
+
+**Outbound at a glance**
+- 8+ years across outbound, lead generation, pre-sales and enterprise sales
+- Built or rebuilt outbound from zero at Eskimi and Inument: ICP, account research, persona messaging and a scalable outreach stack
+- Built a 20+ person lead research team from scratch; lead an 8-person business development team today
+- Pipeline across six regions: United States, Europe, Middle East, Africa, Asia-Pacific and LATAM, Fortune 500 accounts included
 
 ---
 
