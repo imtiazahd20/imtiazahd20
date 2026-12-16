@@ -38,6 +38,24 @@ A one-page profile site, hosted free on GitHub Pages.
 
 ---
 
+## 💼 What I've sold & taken to market
+
+8+ years in global B2B SaaS and IT sales: enterprise deals, outbound built from zero, and go-to-market for new products.
+
+| Product / service | What it is | My part |
+|---|---|---|
+| **[IdeaScale](https://ideascale.com)** | Innovation management software: crowdsourced idea communities used by enterprises and governments | Business Growth Manager, Global Enterprise Sales (2023–now): full sales cycle with CXOs and procurement, demos, RFPs, negotiation |
+| **[Inument](https://inument.com)** | Tech staff augmentation & custom software engineering (Singapore, engineering hub in Dhaka) | International Sales Consultant (2024–now): rebuilt outbound, lead the business development team |
+| **Risovia** | BPO services for global tech companies, by Inument | Sales & business development |
+| **Kinetix** | Digital and creative marketing services for global companies | Sales & business development |
+| **[Hire-a-Mind](https://www.capterra.com/p/10056790/Hire-a-Mind/)** | AI hiring intelligence: AI job descriptions, resume screening and ranking, AI interviews, candidate scoring | Sales & go-to-market |
+| **[FlexiBar](https://apps.shopify.com/flexibar)** | AI announcement bar app for Shopify stores, by Shopiment (launched 2024) | Go-to-market launch |
+| **[Eskimi](https://www.eskimi.com)** | Programmatic advertising platform (DSP): display, video, audio, CTV, DOOH across 30+ markets | Built the outbound pre-sales process and a 20+ person lead research team (2021–2023) |
+
+Markets: United States, Europe, Middle East, Africa, Asia, Australia, LATAM.
+
+---
+
 ## 🛠️ How I build
 
 | | |
