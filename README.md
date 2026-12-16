@@ -40,7 +40,7 @@ A one-page profile site, hosted free on GitHub Pages.
 
 ## 💼 What I've sold & taken to market
 
-8+ years in global B2B SaaS and IT sales: enterprise deals, outbound built from zero, and go-to-market for new products.
+Some of the products and services I've sold and taken to market over the past five years.
 
 | Product / service | What it is | My part |
 |---|---|---|
