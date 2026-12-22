@@ -2,15 +2,9 @@
 
 **AI-first outbound and enterprise sales professional · 8+ years in global B2B SaaS and IT sales.**
 
-I build the systems that create pipeline, and I close the deals that come out of them. Outbound has been
-the thread through my whole career: lead generation and market research for Tier 1 accounts at Quantanite,
-building the outbound pre-sales process and a 20+ person lead research team at Eskimi, and rebuilding
-outbound from zero at Inument, where I lead the business development team. Today I also close global
-enterprise deals at IdeaScale.
+I build commercial engines for technology companies. My 8+ years of experience span international B2B SaaS full-cycle sales, enterprise deal execution, outbound pipeline development, sales-team building and AI-powered GTM systems, all done remotely with buyers across the US, Europe, APAC, the Middle East, Africa and LATAM. I'm also experimenting with AI-assisted (vibe coding) product development and workflow automation to make commercial operations more scalable.
 
-AI runs through all of it. I use it to research accounts and markets, shape ICPs and persona messaging,
-personalise outreach at scale, analyse sales calls, keep the CRM clean and automate sales workflows.
-I also build AI products myself by pair-programming with Claude.
+Outbound has been the thread through my career: lead generation for Tier 1 accounts at Quantanite, building the outbound pre-sales process and a 20+ person lead research team at Eskimi, rebuilding outbound from zero at Inument, and closing global enterprise deals at IdeaScale. AI runs through all of it: I use it to research accounts and markets, shape ICPs and persona messaging, personalise outreach at scale, analyse sales calls, keep the CRM clean and automate sales workflows.
 
 **Outbound at a glance**
 - 8+ years across outbound, lead generation, pre-sales and enterprise sales
