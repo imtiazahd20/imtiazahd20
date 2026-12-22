@@ -12,7 +12,7 @@ Outbound has been the thread through my career: lead generation for Tier 1 accou
 - **AI-powered selling:** using AI across the sales cycle for account research, persona messaging, call analysis and CRM documentation, and bringing it into a team's daily sales work
 - **Outbound built from zero:** rebuilt outbound sales from the ground up at Inument, and earlier built Eskimi's outbound pre-sales process across six regions
 - **Team building and leadership:** built a 20+ person lead research team from scratch at Eskimi; today I lead and coach Inument's 8-person business development team through hiring, pipeline reviews, playbooks and qualification frameworks
-- **Go-to-market launches:** supported the launch of new products and services: FlexiBar (an AI announcement bar app for Shopify), Hire-a-Mind (AI hiring intelligence), Kinetix (digital and creative marketing services) and Risovia (BPO services for global tech companies)
+- **Go-to-market launches:** supported the launch of new products and services: FlexiBar (an AI announcement bar app for Shopify) and, under the Inument group, Hire-a-Mind (AI hiring intelligence), Kinetix (digital and creative marketing services) and Risovia (BPO services for global tech companies)
 
 ---
 
