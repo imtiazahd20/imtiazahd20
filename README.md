@@ -6,11 +6,13 @@ I build commercial engines for technology companies. My 8+ years of experience s
 
 Outbound has been the thread through my career: lead generation for Tier 1 accounts at Quantanite, building the outbound pre-sales process and a 20+ person lead research team at Eskimi, rebuilding outbound from zero at Inument, and closing global enterprise deals (Fortune 500) at IdeaScale. AI runs through all of it: I use it to research accounts and markets, shape ICPs and persona messaging, personalise outreach at scale, analyse sales calls, keep the CRM clean and automate sales workflows.
 
-**Outbound at a glance**
-- 8+ years across outbound, lead generation, pre-sales and enterprise sales
-- Built or rebuilt outbound from zero at Eskimi and Inument: ICP, account research, persona messaging and a scalable outreach stack
-- Built a 20+ person lead research team from scratch; lead an 8-person business development team today
-- Pipeline across six regions: United States, Europe, Middle East, Africa, Asia-Pacific and LATAM, Fortune 500 accounts included
+**My last 5 years at a glance**
+- **Enterprise sales, end to end:** at IdeaScale I own the full sales cycle for innovation management software, from outbound prospecting and tailored demos to RFPs, pricing and contract negotiation, through to a clean handover to onboarding
+- **Global enterprise deals:** closing deals with large organisations, Fortune 500 companies included, working directly with CXOs and procurement teams across the US, Europe, APAC, the Middle East, Africa and LATAM
+- **AI-powered selling:** using AI across the sales cycle for account research, persona messaging, call analysis and CRM documentation, and bringing it into a team's daily sales work
+- **Outbound built from zero:** rebuilt outbound sales from the ground up at Inument, and earlier built Eskimi's outbound pre-sales process across six regions
+- **Team building and leadership:** built a 20+ person lead research team from scratch at Eskimi; today I lead and coach Inument's 8-person business development team through hiring, pipeline reviews, playbooks and qualification frameworks
+- **Go-to-market launches:** supported the launch of new products, including FlexiBar, a Shopify app
 
 ---
 
