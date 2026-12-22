@@ -22,10 +22,10 @@ Outbound has been the thread through my career: lead generation for Tier 1 accou
 |---|---|
 | **Product & market research** | Research markets, competitors and accounts; turn the findings into ICPs, buyer personas and positioning |
 | **Outreach & outbound** | AI-assisted account research and personalised messaging for each persona, run at scale across six regions |
-| **Sales workflows** | Call analysis and coaching, CRM documentation, enablement content and workflow automation; led AI adoption in a business development team |
+| **Sales workflows** | CRM documentation, enablement content and workflow automation; led AI adoption in a business development team |
 | **Prototyping & building** | Take an idea from roadmap to a live product with Claude as my pair programmer, and build AI features (Gemini, OpenAI) into the products |
 
-**AI:** Claude · Gemini · OpenAI &nbsp;|&nbsp; **Sales stack:** HubSpot · Pipedrive · Sales Navigator · ZoomInfo · Apollo · Instantly &nbsp;|&nbsp; **Build stack:** Next.js · TypeScript · Supabase · Vercel
+**AI:** Claude · Gemini · OpenAI · Grok (ICP prospecting & enrichment) &nbsp;|&nbsp; **Sales stack:** Clay (GTM automation) · HubSpot · Pipedrive · Sales Navigator · ZoomInfo · Apollo · Instantly &nbsp;|&nbsp; **Build stack:** Next.js · TypeScript · Supabase · Vercel
 
 ---
 
