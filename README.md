@@ -7,10 +7,12 @@ I build commercial engines for technology companies. My 8+ years of experience s
 Outbound has been the thread through my career: lead generation for Tier 1 accounts at Quantanite, building the outbound pre-sales process and a 20+ person lead research team at Eskimi, rebuilding outbound from zero at Inument, and closing global enterprise deals (Fortune Global 500) at IdeaScale. AI runs through all of it: I use it to research accounts and markets, shape ICPs and persona messaging, personalise outreach at scale, analyse sales calls, keep the CRM clean and automate sales workflows.
 
 **My last 5 years at a glance**
-- **Enterprise sales, end to end:** at IdeaScale I own the full sales cycle for innovation management software, from outbound prospecting and tailored demos to RFPs, pricing and contract negotiation, through to a clean handover to onboarding; promoted to Business Growth Manager within five months of joining
-- **Global enterprise deals:** closing deals with large organisations, Fortune Global 500 companies included, working directly with CXOs and procurement teams across the US, Europe, APAC, the Middle East, Africa and LATAM
+- **Enterprise sales, end to end:** at IdeaScale I owned the full sales cycle for innovation management software, including innovation-challenge and hackathon programs, from outbound prospecting and tailored demos to RFPs, pricing and contract negotiation, through to a clean handover to onboarding; promoted to Business Growth Manager within five months of joining
+- **Global enterprise deals:** closed deals with large organisations, Fortune Global 500 companies included, working directly with CXOs and procurement teams across the US, Europe, APAC, the Middle East, Africa and LATAM
 - **AI-powered selling:** using AI across the sales cycle for account research, persona messaging, call analysis and CRM documentation, and bringing it into a team's daily sales work
 - **Outbound built from zero:** rebuilt outbound sales from the ground up at Inument, and earlier built Eskimi's outbound pre-sales process across six regions
+- **Signal-based pipeline and experiments:** at Inument I build target lists in Clay from hiring, funding, job-change and tech-stack signals, and run channel and messaging experiments with a clear test for each, then cut what underperforms and scale what books meetings
+- **Pricing and product input:** shaped pricing, packaging and proposals at IdeaScale and Inument, and fed buyer feedback into product roadmaps and offerings
 - **Team building and leadership:** built a 20+ person lead research team from scratch at Eskimi; today I lead and coach Inument's 8-person business development team through hiring, pipeline reviews, playbooks and qualification frameworks
 - **Go-to-market launches:** supported the launch of new products and services: FlexiBar (an AI announcement bar app for Shopify) and, under the Inument group, Hire-a-Mind (AI hiring intelligence), Kinetix (digital and creative marketing services) and Risovia (BPO services for global tech companies)
 
@@ -21,8 +23,8 @@ Outbound has been the thread through my career: lead generation for Tier 1 accou
 | Area | What I do with AI |
 |---|---|
 | **Product & market research** | Research markets, competitors and accounts; turn the findings into ICPs, buyer personas and positioning |
-| **Outreach & outbound** | AI-assisted account research and personalised messaging for each persona, run at scale across six regions |
-| **Sales workflows** | CRM documentation, enablement content and workflow automation; led AI adoption in a business development team |
+| **Outreach & outbound** | Signal-based target lists in Clay (hiring, funding, job changes, tech stack), AI-assisted account research and personalised messaging for each persona, run at scale across six regions |
+| **Sales workflows** | CRM documentation, enablement content and workflow automation, wiring together CRMs, sequencers, scrapers and APIs; led AI adoption in a business development team |
 | **Prototyping & building** | Take an idea from roadmap to a live product with Claude as my pair programmer, and build AI features (Gemini, OpenAI) into the products |
 
 **AI:** Claude · Gemini · OpenAI · Grok (ICP prospecting & enrichment) &nbsp;|&nbsp; **Sales stack:** Clay (GTM automation) · HubSpot · Pipedrive · Sales Navigator · ZoomInfo · Apollo · Instantly &nbsp;|&nbsp; **Build stack:** Next.js · TypeScript · Supabase · Vercel
@@ -32,7 +34,7 @@ Outbound has been the thread through my career: lead generation for Tier 1 accou
 ## 🚀 Featured builds
 
 ### 💡 [InnovationFlow AI](https://github.com/imtiazahd20/innovationflow-ai) · [**Live demo →**](https://innovationflow-ai.vercel.app)
-An AI-powered platform for running innovation challenges and hackathons.
+An AI-powered platform for running innovation challenges and hackathons, shaped by what I learned selling challenge and hackathon programs at IdeaScale.
 
 - **AI Challenge Generator** – drafts a full challenge kit (brief, judging rubric, eligibility, team rules, announcements) with Google Gemini
 - **Full challenge lifecycle** – draft → announce → open for ideas → judging → results, with programmes grouping several challenges
@@ -62,7 +64,7 @@ Some of the products and services I've sold and taken to market over the past fi
 
 | Product / service | What it is | My part |
 |---|---|---|
-| **[IdeaScale](https://ideascale.com)** | Innovation management software: crowdsourced idea communities used by enterprises and governments | Business Growth Manager, Global Enterprise Sales: full sales cycle with CXOs and procurement, demos, RFPs, negotiation |
+| **[IdeaScale](https://ideascale.com)** | Innovation management software: crowdsourced idea communities used by enterprises and governments | Business Growth Manager, Global Enterprise Sales: full sales cycle with CXOs and procurement, demos, RFPs, negotiation, innovation-challenge and hackathon programs |
 | **[Inument](https://inument.com)** | Tech staff augmentation & custom software engineering (Singapore, engineering hub in Dhaka) | International Sales Consultant: rebuilt outbound, lead the business development team |
 | **Risovia** | BPO services for global tech companies, by Inument | Sales & business development |
 | **Kinetix** | Digital and creative marketing services for global companies | Sales & business development |
